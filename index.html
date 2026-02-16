@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/stackblitz-favicon-editor.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebContainers Code Editor</title>
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <header class="app-header">
+        <div class="header-content">
+          <div class="header-left">
+            <h1>Code Editor</h1>
+            <p class="subtitle">WebContainers API</p>
+          </div>
+          <a class="docs-link" href="https://webcontainers.io" target="_blank" rel="noreferrer noopener">
+            Documentation
+          </a>
+        </div>
+      </header>
+
+      <div id="app" class="app-container">
+        <div class="content-wrapper">
+          <div class="editor-preview-section">
+            <div id="editorContainer"></div>
+            <div id="previewContainer"></div>
+          </div>
+          <div id="consolePanel" class="console-panel">
+            <div class="console-header">
+              <span class="console-title">Console Output</span>
+              <div class="console-tools">
+                <button id="consoleClear" class="console-btn" title="Clear console">Clear</button>
+                <button id="consoleMinimize" class="console-btn" title="Toggle console">−</button>
+              </div>
+            </div>
+            <div id="consoleContent" class="console-content"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
